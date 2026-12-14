@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="509" height="52" viewBox="0 0 509 52" id="still" role="img" aria-label="Hi, I’m Marco Modestino">
+  <defs>
+    <linearGradient id="tint" x1="0" y1="0" x2="1" y2=".14">
+      <stop stop-color="#0472be"/>
+      <stop offset=".55" stop-color="#325ddf"/>
+      <stop offset="1" stop-color="#7c44da"/>
+    </linearGradient>
+    <clipPath id="line"><rect class="type" x="-437" width="437" height="52" transform="translate(437 0)"/></clipPath>
+  </defs>
+  <style>
+    text { font: 700 32px "SFMono-Regular", Menlo, Consolas, monospace; }
+    @media (prefers-color-scheme: dark) {
+      #tint stop:first-child { stop-color: #42d5ff }
+      #tint stop:nth-child(2) { stop-color: #689eff }
+      #tint stop:last-child { stop-color: #bd96ff }
+    }
+    #still:target * { animation: none }
+    @media (prefers-reduced-motion: no-preference) {
+      .type { animation: type 1.38s steps(23,end) backwards }
+      .marker { animation: slide 1.38s steps(23,end) backwards, blink 1.05s step-end 1.4s 4 }
+      @keyframes type { from { transform: translateX(0) } to { transform: translateX(437px) } }
+      @keyframes slide { from { transform: translateX(-437px) } to { transform: translateX(0) } }
+      @keyframes blink { 50% { opacity: 0 } }
+    }
+  </style>
+  <path d="M7 17l12 11L7 39" fill="none" stroke="#158ed6" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+  <g transform="translate(36 0)" clip-path="url(#line)">
+    <text x="0" y="39" textLength="437" lengthAdjust="spacingAndGlyphs" fill="url(#tint)">Hi, I’m Marco Modestino</text>
+  </g>
+  <path class="marker" d="M478 41h19" stroke="#9563ee" stroke-width="4"/>
+</svg>

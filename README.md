@@ -1,30 +1,31 @@
-<h1 align="center">Hey, I’m Marco 👋</h1>
+<h1 align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/hello.svg#still">
+    <img src="assets/hello.svg" width="509" alt="Hi, I’m Marco Modestino">
+  </picture>
+</h1>
 
 <p align="center">
-  CS student at the University of Windsor<br>
-  Looking for a <strong>Summer 2027 internship</strong> in software engineering or machine learning
+  <strong>Computer Science @ University of Windsor</strong><br>
+  Looking for <strong>Summer 2027</strong> internships in software engineering or machine learning
 </p>
 
 <p align="center">
-  Junior&nbsp;Software&nbsp;Developer at&nbsp;<a href="https://www.marcomodestino.com/#experience" title="John Simpson Odette Student Investment Fund">JSOSIF</a> · Lead&nbsp;Web&nbsp;Developer at&nbsp;<a href="https://www.enactuswindsor.ca/">Enactus&nbsp;Windsor</a>
+  <a href="https://www.marcomodestino.com/"><img src="assets/portfolio.svg" height="30" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/marco-modestino/"><img src="assets/linkedin.svg" height="30" alt="LinkedIn"></a>
+  <a href="mailto:marco.modestino@gmail.com"><img src="assets/gmail.svg" height="30" alt="Gmail"></a>
+  <a href="https://leetcode.com/marcomod/"><img src="assets/leetcode.svg" height="30" alt="LeetCode"></a>
+  <img src="assets/discord.svg" height="30" alt="Discord @marco_mod">
 </p>
 
-<p align="center">
-  I built <a href="https://www.marcomodestino.com/projects/summit-hockey">Summit Hockey</a>, a training platform used by 100+ people, including Olympians.<br>
-  I ran my <a href="https://github.com/marcomod/world-cup-sim">World Cup simulator</a> until Canada won. It&nbsp;only took <a href="https://world-cup-sim-murex.vercel.app/?round=round_of_32&amp;seed=1031">1,031&nbsp;tries</a>.
-</p>
+<h3>⚡ What I’m working on</h3>
 
-<p align="center">
-  <a href="https://world-cup-sim-murex.vercel.app/?round=round_of_32&amp;seed=1031" title="Replay Canada’s run from the round of 32"><picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="assets/canada.svg#final">
-    <img src="assets/canada.svg" width="340" alt="Replay simulation 1,031. Canada beat Colombia 3–2 in the final.">
-  </picture></a>
+<p>
+  🏒 &nbsp;<strong><a href="https://www.marcomodestino.com/projects/summit-hockey">Summit Hockey</a></strong> &nbsp;·&nbsp; Created a training platform for 100+ users, including Olympians.
 </p>
-
-<p align="center">
-  <strong><a href="https://www.marcomodestino.com/">Portfolio</a></strong> ·
-  <a href="https://www.linkedin.com/in/marco-modestino/">LinkedIn</a> ·
-  <a href="mailto:marco.modestino@gmail.com">Email</a> ·
-  <a href="https://leetcode.com/marcomod/">LeetCode</a> ·
-  Discord&nbsp;<code>@marco_mod</code>
+<p>
+  📈 &nbsp;<strong>Junior Software Developer @ <a href="https://www.marcomodestino.com/#experience" title="John Simpson Odette Student Investment Fund">JSOSIF</a></strong> &nbsp;·&nbsp; Building React dashboards for a $280K+ fund.
+</p>
+<p>
+  🌱 &nbsp;<strong>Lead Web Developer @ <a href="https://www.enactuswindsor.ca/">Enactus Windsor</a></strong> &nbsp;·&nbsp; Built the site and volunteer hours tracker.
 </p>
