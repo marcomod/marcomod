@@ -1,21 +1,19 @@
-<h1 align="center">Hi 👋, I'm Marco Modestino</h1>
-<h3 align="center"> Looking for SWE/ML internships for Summer 2027 · CS Student @ UWindsor</h3>
+<h1 align="center">Hi, I’m Marco Modestino 👋</h1>
+
 <p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Currently+building+Summit+Hockey;Junior+Dev+%40+JSOSIF+%7C+Lead+Web+Dev+%40+Enactus" alt="Typing SVG" />
-  </a>
+  Computer science student at the University of Windsor<br>
+  Looking for a <strong>Summer 2027 internship</strong> in software engineering or machine learning
 </p>
 
-### 🔗 Connect with Me
-<p align="left">
-  <a href="https://linkedin.com/in/marco-modestino-9b8091218" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://leetcode.com/marcomod" target="_blank">
-    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" />
-  </a>
-  <a href="mailto:marco.modestino@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <img src="https://img.shields.io/badge/Discord-%40marco__mod-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord: @marco_mod" />
+<p align="center">
+  I built <a href="https://www.marcomodestino.com/projects/summit-hockey">Summit Hockey</a>, a training platform used by 100+ people, including Olympians.<br>
+  I’m a junior software developer at <a href="https://www.marcomodestino.com/#experience" title="John Simpson Odette Student Investment Fund">JSOSIF</a> and the lead web developer at <a href="https://www.enactuswindsor.ca/">Enactus Windsor</a>.
+</p>
+
+<p align="center">
+  <strong><a href="https://www.marcomodestino.com/">Portfolio</a></strong> ·
+  <a href="https://www.linkedin.com/in/marco-modestino/">LinkedIn</a> ·
+  <a href="mailto:marco.modestino@gmail.com">Email</a> ·
+  <a href="https://leetcode.com/marcomod/">LeetCode</a> ·
+  Discord <code>@marco_mod</code>
 </p>
