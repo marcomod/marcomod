@@ -21,7 +21,7 @@
 <h3>⚡ What I’m working on</h3>
 
 <p>
-  🏒 &nbsp;<strong><a href="https://www.marcomodestino.com/projects/summit-hockey">Summit Hockey</a></strong> &nbsp;·&nbsp; Created a training platform for 100+ users, including Olympians.
+  🏒 &nbsp;<strong><a href="https://www.marcomodestino.com/projects/summit-hockey">Summit Hockey</a></strong> &nbsp;·&nbsp; Created a training platform for 100+ users, including professionals and even a player selected for the world juniors this year!
 </p>
 <p>
   📈 &nbsp;<strong>Junior Software Developer @ <a href="https://www.marcomodestino.com/#experience" title="John Simpson Odette Student Investment Fund">JSOSIF</a></strong> &nbsp;·&nbsp; Building React dashboards for a $280K+ fund.
