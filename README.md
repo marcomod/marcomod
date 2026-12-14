@@ -21,7 +21,7 @@
 ## ⚡ What I’m working on
 
 🏒 &nbsp;**[Summit Hockey](https://www.marcomodestino.com/projects/summit-hockey)** &nbsp; `Sole Developer`<br>
-I built a training platform for **100+ users**, including professional players, Olympians and a player selected for the **2027 World Juniors**.
+Built a training platform for **100+ users**, including pros, Olympians and a **2027 World Juniors** selection.
 
 📈 &nbsp;**[JSOSIF](https://www.marcomodestino.com/#experience "John Simpson Odette Student Investment Fund")** &nbsp; `Junior Software Developer`<br>
 I build React dashboards that help student analysts track a **$280K+ investment fund**.
